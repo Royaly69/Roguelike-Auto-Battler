@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a407671a9832d745a60a06620686022, type: 3}
+  m_Name: ClericBoss
+  m_EditorClassIdentifier: Assembly-CSharp::BossEncounter
+  spawns:
+  - definition: {fileID: 11400000, guid: 669e2c423dea19845b70324a5498609e, type: 2}
+    cell: {x: 4, y: 7}
+    items: []
+    statScale: 3

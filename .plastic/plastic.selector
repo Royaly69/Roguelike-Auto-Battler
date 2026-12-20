@@ -1,0 +1,4 @@
+repository "Rogue-Like Auto Battle/Rogue-Like Auto Battle@5774077670968@cloud"
+  path "/"
+    br "/main"
+    co "/main"

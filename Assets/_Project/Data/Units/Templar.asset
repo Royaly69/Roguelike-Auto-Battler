@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f7df8fb4f43df648827e582009e9af8, type: 3}
+  m_Name: Templar
+  m_EditorClassIdentifier: Assembly-CSharp::UnitDefinition
+  displayName: Templar
+  baseStats:
+    maxHP: 200
+    attackDamage: 5
+    attackSpeed: 1
+    moveSpeed: 1.5
+    attackRange: 1
+    armor: 30
+    lifesteal: 0
+  abilities:
+  - {fileID: 11400000, guid: ea13e90e69917b5458d8de21fc44223b, type: 2}
+  itemSlots: 3
+  viewPrefab: {fileID: 1970417056838732057, guid: bdc75acfcf3cadd408c08b9c61ff52e2, type: 3}

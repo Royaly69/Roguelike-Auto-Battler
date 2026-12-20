@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe6082b908cfd18478ccd462f17c234f, type: 3}
+  m_Name: Slayer's Sword
+  m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
+  displayName: Slayer's Sword
+  icon: {fileID: 0}
+  description: 
+  statBonuses:
+  - stat: 1
+    type: 0
+    value: 20
+  - stat: 1
+    type: 2
+    value: 20
+  - stat: 6
+    type: 1
+    value: 20
+  abilities:
+  - {fileID: 11400000, guid: 44268118b8c0d2e42920261dcabe9dd0, type: 2}

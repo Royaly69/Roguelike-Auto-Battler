@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33ea9e77e468181498e130370b1a5b69, type: 3}
+  m_Name: BossRoster
+  m_EditorClassIdentifier: Assembly-CSharp::BossRoster
+  stages:
+  - candidates:
+    - {fileID: 11400000, guid: 95fbeee159bca5a4eb41221c6d4b5f2f, type: 2}
+    - {fileID: 11400000, guid: 619186fcc05fdef4cb62927ca323c1f0, type: 2}
+    - {fileID: 11400000, guid: 23fccac2c93bde34eb2a09253674a54f, type: 2}
